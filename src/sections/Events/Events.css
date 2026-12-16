@@ -1,0 +1,14 @@
+/* Emerald in the middle, melting into the ivory above and below. */
+.events {
+  background: linear-gradient(
+    180deg,
+    var(--color-ivory) 0,
+    var(--color-gold-light) 45px,
+    var(--color-leaf-mid) 130px,
+    var(--color-leaf) 210px,
+    var(--color-leaf) calc(100% - 210px),
+    var(--color-leaf-mid) calc(100% - 130px),
+    var(--color-gold-light) calc(100% - 45px),
+    var(--color-ivory) 100%
+  );
+}

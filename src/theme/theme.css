@@ -3,33 +3,33 @@
  * Tailwind turns each variable into classes, e.g. --color-kumkum gives text-kumkum and bg-kumkum.
  */
 @theme static {
-  --color-ink: #2a1712;
-  --color-ink-soft: #5a4337;
-  --color-kumkum: #b3122e;
-  --color-turmeric: #e8a317;
-  --color-gold-light: #f6cf62;
-  --color-gold-dark: #8a5d08;
-  --color-gold-line: #c9962b;
-  --color-leaf: #2e6b34;
-  --color-ivory: #fbf3e1;
-  --color-ivory-light: #fffaf0;
-  --color-sand: #f6e4bc;
+  --color-ink: #240d08;
+  --color-ink-soft: #4a2a1c;
+  --color-kumkum: #9b0a2c;
+  --color-turmeric: #f4a800;
+  --color-gold-light: #ffd45c;
+  --color-gold-dark: #7c4f00;
+  --color-gold-line: #d19a0c;
+  --color-leaf: #0b5a34;
+  --color-ivory: #fdf0d0;
+  --color-ivory-light: #fff7e3;
+  --color-sand: #f8d88f;
 
-  --color-card: #fff9ec;
-  --color-leaf-mid: #3d7f40;
-  --color-leaf-light: #8dbb6a;
-  --color-marigold: #e8701a;
-  --color-marigold-light: #ffc23c;
+  --color-card: #fff6de;
+  --color-leaf-mid: #14804a;
+  --color-leaf-light: #74b84c;
+  --color-marigold: #f26b0a;
+  --color-marigold-light: #ffbc14;
 
   /* The colour blend into and out of the countdown. */
-  --color-blend-gold: #f0c468;
-  --color-blend-orange: #e07f35;
-  --color-blend-red: #c3352f;
+  --color-blend-gold: #f2b63a;
+  --color-blend-orange: #dc5f14;
+  --color-blend-red: #b9152c;
 
-  --color-curtain: #f7e3b0;
-  --color-curtain-light: #fff6da;
-  --color-curtain-shade: #e9c97f;
-  --color-pearl: #d9b765;
+  --color-curtain: #850c2a;
+  --color-curtain-light: #b51a3d;
+  --color-curtain-shade: #4c0515;
+  --color-pearl: #d9a21b;
 
   --font-serif: 'Cormorant Garamond', Georgia, serif;
   --font-telugu: 'Noto Serif Telugu', serif;

@@ -24,17 +24,17 @@
 .door-left {
   left: 0;
   transform-origin: left center;
-  background: linear-gradient(90deg, #e8cd94, #f6e7c2);
+  background: linear-gradient(90deg, #4c0515, #8d0f2e);
   border-right: 4px solid var(--color-gold-dark);
-  box-shadow: inset -10px 0 18px rgb(120 80 10 / 18%);
+  box-shadow: inset -10px 0 18px rgb(20 0 5 / 45%);
 }
 
 .door-right {
   right: 0;
   transform-origin: right center;
-  background: linear-gradient(270deg, #e8cd94, #f6e7c2);
+  background: linear-gradient(270deg, #4c0515, #8d0f2e);
   border-left: 3px solid var(--color-gold-line);
-  box-shadow: inset 10px 0 18px rgb(120 80 10 / 18%);
+  box-shadow: inset 10px 0 18px rgb(20 0 5 / 45%);
 }
 
 .door-art {
@@ -75,7 +75,7 @@
   display: block;
   width: 100%;
   overflow: visible;
-  filter: drop-shadow(0 12px 14px rgb(90 55 10 / 38%));
+  filter: drop-shadow(0 12px 14px rgb(20 0 5 / 55%));
 }
 
 .doors[data-opened='true'] .medallion {

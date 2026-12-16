@@ -19,18 +19,25 @@ Designed at **390 x 844** (phone). On larger screens, keep the column centred.
 
 ## Colours
 
+A royal palette, asked for by the owner on 2026-12-16 in place of the demo's softer one. These values
+(and `src/theme/`) win over the colours in `demo.html` and `source/`; layout and timing still come from
+those.
+
 | Use | Value |
 |---|---|
-| Ink (body text) | `#2A1712` |
-| Soft ink | `#5A4337` |
-| Kumkum red (names, headings, countdown) | `#B3122E` |
-| Turmeric | `#E8A317` |
-| Light gold | `#F6CF62` |
-| Dark gold | `#8A5D08`, `#A8700B` |
-| Gold line | `#C9962B`, `#C9A24A` |
-| Mango leaf green | `#2E6B34` |
-| Ivory (page) | `#FBF3E1`, `#FFFAF0` |
-| Warm sand | `#F6E4BC`, `#FBE7B5` |
+| Ink (body text) | `#240D08` |
+| Soft ink | `#4A2A1C` |
+| Crimson (names, headings, countdown) | `#9B0A2C` |
+| Maroon (doors, curtains) | `#850C2A`, `#4C0515` |
+| Turmeric | `#F4A800` |
+| Light gold | `#FFD45C` |
+| Dark gold | `#7C4F00` |
+| Gold line | `#D19A0C` |
+| Emerald (leaves, events) | `#0B5A34`, `#14804A` |
+| Ivory (page) | `#FDF0D0`, `#FFF7E3` |
+| Warm sand | `#F8D88F` |
+
+The events block is emerald, blended into the ivory above and below.
 
 ## Fonts
 

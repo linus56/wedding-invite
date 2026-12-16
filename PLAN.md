@@ -201,3 +201,4 @@ sections: [
 - **2026-12-16:** step 9 checked on 320 to 1280 px; accessibility test added (`tests/e2e/accessibility.spec.ts`).
   First visit is about 285 KB. `public/_headers` sets caching. Still to do: try it on a real phone. There are no
   photos or music yet: resize them before adding them.
+- **2026-12-16:** royal palette (maroon, crimson, gold, emerald) replaces the softer colours at the owner's request.

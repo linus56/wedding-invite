@@ -6,13 +6,14 @@ import { calendarHref } from '../../lib/calendar'
 import { formatDateTime } from '../../lib/dates'
 import { directionsUrl } from '../../lib/maps'
 import type { SectionProps } from '../types'
+import './Events.css'
 
 export function Events({ wedding }: SectionProps<'events'>) {
   const couple = `${wedding.groom.name} & ${wedding.bride.name}`
 
   return (
-    <section className="from-ivory via-sand to-ivory bg-linear-to-b px-5 py-16 text-center">
-      <SectionHeading title="పెళ్లి వేడుకలు" subtitle="The celebrations" />
+    <section className="events px-5 pt-56 pb-56 text-center">
+      <SectionHeading tone="dark" title="పెళ్లి వేడుకలు" subtitle="The celebrations" />
       <div className="flex flex-col gap-5">
         {wedding.events.map((event) => {
           const place = event.mapQuery ?? `${event.place}, ${wedding.city}`
