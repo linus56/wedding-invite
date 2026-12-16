@@ -3,15 +3,16 @@
 ## Progress
 
 ```
-[██████████████░░░░░░]  70%   7 of 10 steps done
+[████████████████░░░░]  80%   8 of 10 steps done
 ```
 
-**Next:** step 2 (hosting), then the real-phone check that finishes step 9 (step 2, hosting, is still postponed by the owner). Work is on the `build/site` branch.
+**Next:** try the live site on a real phone (finishes step 9), then step 10. Live at
+https://wedding-invite-24y.pages.dev (Cloudflare Pages deploys `main`). Work is on the `build/site` branch.
 
 | #   | Step                            | Status                   |
 | --- | ------------------------------- | ------------------------ |
 | 1   | Project setup, linting, tests   | ✅ Done                  |
-| 2   | GitHub and Cloudflare Pages     | ⏸️ Postponed             |
+| 2   | Hosting on Cloudflare Pages     | ✅ Done                  |
 | 3   | Theme, config, section registry | ✅ Done                  |
 | 4   | Shared components               | ✅ Done                  |
 | 5   | Hero, Welcome, Countdown        | ✅ Done                  |
@@ -120,11 +121,11 @@ sections: [
 - [x] Blank page runs; `npm run check` and `npm run test:e2e` pass
 - [x] Committed
 
-### 2. Hosting ⏸️
+### 2. Hosting ✅
 
-- [ ] Empty GitHub repository (ask the owner; private is fine)
-- [ ] Push the code
-- [ ] Owner signs in to Cloudflare and connects the repo: build `npm run build`, output `dist`
+- [x] Empty GitHub repository (ask the owner; private is fine)
+- [x] Push the code
+- [x] Owner signs in to Cloudflare and connects the repo: build `npm run build`, output `dist`
 - **Done when:** the page is live at a `pages.dev` link
 
 ### 3. Theme, config, section registry ✅
@@ -204,3 +205,6 @@ sections: [
 - **2026-12-16:** royal palette (maroon, crimson, gold, emerald) replaces the softer colours at the owner's request.
 - **2026-12-16:** added the save-the-date section (`src/sections/SaveTheDate/`) before the venue. Its tagline and
   hashtag are in the config.
+- **2026-12-16:** step 2 done. The owner connected the GitHub repository in Cloudflare; live site checked.
+- **2026-12-16:** auto-scroll now continues from the countdown through the story and events, ending on save the date
+  (about a minute after the tap), at the owner's request. Times and speed are in `src/opening/timing.ts`.

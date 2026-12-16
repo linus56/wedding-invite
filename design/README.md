@@ -50,6 +50,8 @@ Added by the owner on 2026-12-16, shown just before the venue. It is not in `dem
 https://invitemaker.in/template/im183-save-the-date with our own artwork: a garlanded car drives down a
 leaf-lined road, wipes away the "Save the Date" written along it and uncovers the date, names and hashtag.
 
+After the countdown the page keeps scrolling by itself, slowly, and stops at save the date (added 2026-12-16).
+
 ## Page order
 
 1. **Opening doors:** two embossed mango-leaf panels, gold cord down the middle, scalloped

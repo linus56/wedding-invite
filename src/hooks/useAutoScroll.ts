@@ -5,6 +5,8 @@ export interface ScrollStop {
   section: SectionType
   /** Milliseconds after scrolling is switched on. */
   at: number
+  /** Pixels per second, for scrolling steadily past content that is meant to be read. */
+  speed?: number
 }
 
 const glideTime = 2800
@@ -20,24 +22,28 @@ export function useAutoScroll(active: boolean, stops: readonly ScrollStop[]) {
 
     let frame = 0
 
-    const glideTo = (section: SectionType) => {
+    const glideTo = ({ section, speed }: ScrollStop) => {
       const target = document.querySelector(`[data-section="${section}"]`)
       if (!target) return
 
       const from = window.scrollY
       const distance = target.getBoundingClientRect().top
       const start = performance.now()
+      const duration = speed ? (Math.abs(distance) / speed) * 1000 : glideTime
+      // A second glide must not fight one that is still running.
+      cancelAnimationFrame(frame)
 
       const step = (now: number) => {
-        const progress = Math.min(1, Math.max(0, (now - start) / glideTime))
-        const eased = (1 - Math.cos(Math.PI * progress)) / 2
+        const progress = Math.min(1, Math.max(0, (now - start) / duration))
+        // Reading pace stays even; a short hop eases in and out.
+        const eased = speed ? progress : (1 - Math.cos(Math.PI * progress)) / 2
         window.scrollTo(0, from + distance * eased)
         if (progress < 1) frame = requestAnimationFrame(step)
       }
       frame = requestAnimationFrame(step)
     }
 
-    const timers = stops.map(({ section, at }) => setTimeout(() => glideTo(section), at))
+    const timers = stops.map((stop) => setTimeout(() => glideTo(stop), stop.at))
 
     const stop = () => {
       timers.forEach(clearTimeout)

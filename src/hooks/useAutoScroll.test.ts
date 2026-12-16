@@ -28,6 +28,21 @@ describe('useAutoScroll', () => {
     expect(scrollTo).toHaveBeenCalled()
   })
 
+  it('takes longer over a longer way when a speed is set', () => {
+    const target = document.querySelector('[data-section]')!
+    vi.spyOn(target, 'getBoundingClientRect').mockReturnValue({ top: 1000 } as DOMRect)
+    const paced: ScrollStop[] = [{ section: 'welcome', at: 0, speed: 100 }]
+    renderHook(() => useAutoScroll(true, paced))
+
+    vi.advanceTimersByTime(5000)
+    const halfway = scrollTo.mock.lastCall![1] as number
+    expect(halfway).toBeGreaterThan(450)
+    expect(halfway).toBeLessThan(550)
+
+    vi.advanceTimersByTime(6000)
+    expect(scrollTo).toHaveBeenLastCalledWith(0, 1000)
+  })
+
   it('gives up once the guest takes over', () => {
     renderHook(() => useAutoScroll(true, stops))
     window.dispatchEvent(new Event('wheel'))
