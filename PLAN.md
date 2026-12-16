@@ -8,18 +8,18 @@
 
 **Next:** step 3 (step 2, hosting, was postponed by the owner)
 
-| #   | Step                            | Status                     |
-| --- | ------------------------------- | -------------------------- |
-| 1   | Project setup, linting, tests   | ✅ Done, not committed yet |
-| 2   | GitHub and Cloudflare Pages     | ⏸️ Postponed               |
-| 3   | Theme, config, section registry | ⬜ Next                    |
-| 4   | Shared components               | ⬜                         |
-| 5   | Hero, Welcome, Countdown        | ⬜                         |
-| 6   | Story, Events, Venue            | ⬜                         |
-| 7   | Opening sequence                | ⬜                         |
-| 8   | Auto-scroll and music           | ⬜                         |
-| 9   | Phones, accessibility, speed    | ⬜                         |
-| 10  | Real content and launch         | ⬜                         |
+| #   | Step                            | Status       |
+| --- | ------------------------------- | ------------ |
+| 1   | Project setup, linting, tests   | ✅ Done      |
+| 2   | GitHub and Cloudflare Pages     | ⏸️ Postponed |
+| 3   | Theme, config, section registry | ⬜ Next      |
+| 4   | Shared components               | ⬜           |
+| 5   | Hero, Welcome, Countdown        | ⬜           |
+| 6   | Story, Events, Venue            | ⬜           |
+| 7   | Opening sequence                | ⬜           |
+| 8   | Auto-scroll and music           | ⬜           |
+| 9   | Phones, accessibility, speed    | ⬜           |
+| 10  | Real content and launch         | ⬜           |
 
 ## Resuming work (read this first)
 
@@ -118,7 +118,7 @@ sections: [
 - [x] React, Vite, TypeScript, Tailwind
 - [x] ESLint, Prettier, Vitest, Playwright
 - [x] Blank page runs; `npm run check` and `npm run test:e2e` pass
-- [ ] Commit (waiting for the owner to ask)
+- [x] Committed
 
 ### 2. Hosting ⏸️
 
