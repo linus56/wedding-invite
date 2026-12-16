@@ -13,6 +13,9 @@ export const wedding: Wedding = {
     { name: 'Reception', startsAt: '2027-02-16T19:00:00+05:30', place: '[Function hall name]' },
   ],
   venue: { name: '[Function hall name]', address: '[Street, area], Hyderabad' },
+  opening: true,
+  // Put a track you may use in public/ and remove the two slashes.
+  // music: '/music.mp3',
   sections: [
     { type: 'hero' },
     {

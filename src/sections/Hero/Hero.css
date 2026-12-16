@@ -35,9 +35,7 @@
   font-size: calc(var(--u) * 18);
 }
 
-.hero-names {
-  display: flex;
-  flex-direction: column;
+.hero-name {
   font-size: calc(var(--u) * 56);
   line-height: 1.05;
 }
@@ -70,7 +68,31 @@
   translate: -50% 0;
   padding: 4px 18px;
   border-radius: 999px;
+  transition: opacity 1s 6s;
   font-size: calc(var(--u) * 14);
   letter-spacing: 3px;
   white-space: nowrap;
+}
+
+.hero-line {
+  transition:
+    opacity 0.9s cubic-bezier(0.5, 0, 0.2, 1),
+    translate 0.9s cubic-bezier(0.5, 0, 0.2, 1);
+  transition-delay: calc(3.1s + var(--order) * 0.3s);
+}
+
+.hero[data-opened='false'] .hero-line {
+  opacity: 0;
+  translate: 0 18px;
+}
+
+.hero[data-opened='false'] .hero-cue {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-line,
+  .hero-cue {
+    transition: none;
+  }
 }

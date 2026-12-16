@@ -18,6 +18,8 @@
 .curtain-cloth {
   position: absolute;
   inset: 0;
+  clip-path: var(--tied);
+  transition: clip-path 2.2s cubic-bezier(0.5, 0, 0.2, 1) 1.3s;
   background: repeating-linear-gradient(
     90deg,
     var(--color-curtain) 0,
@@ -29,6 +31,8 @@
 
 .curtain-pearl {
   position: absolute;
+  left: var(--tied);
+  transition: left 2.2s cubic-bezier(0.5, 0, 0.2, 1) 1.3s;
   width: 8px;
   height: 8px;
   margin: -4px 0 0 -4px;
@@ -43,5 +47,26 @@
   width: 40px;
   height: 14px;
   border-radius: 7px;
+  transition: opacity 0.6s 3.2s;
   background: linear-gradient(var(--color-gold-light), var(--color-gold-dark));
+}
+
+[data-opened='false'] .curtain-cloth {
+  clip-path: var(--closed);
+}
+
+[data-opened='false'] .curtain-pearl {
+  left: 100%;
+}
+
+[data-opened='false'] .curtain-tie {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .curtain-cloth,
+  .curtain-pearl,
+  .curtain-tie {
+    transition: none;
+  }
 }

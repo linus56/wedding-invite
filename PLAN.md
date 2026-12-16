@@ -3,10 +3,10 @@
 ## Progress
 
 ```
-[████████░░░░░░░░░░░░]  40%   4 of 10 steps done
+[██████████████░░░░░░]  70%   7 of 10 steps done
 ```
 
-**Next:** step 6 (step 2, hosting, is still postponed by the owner). Work is on the `build/site` branch.
+**Next:** step 9 (step 2, hosting, is still postponed by the owner). Work is on the `build/site` branch.
 
 | #   | Step                            | Status       |
 | --- | ------------------------------- | ------------ |
@@ -15,10 +15,10 @@
 | 3   | Theme, config, section registry | ✅ Done      |
 | 4   | Shared components               | ✅ Done      |
 | 5   | Hero, Welcome, Countdown        | ✅ Done      |
-| 6   | Story, Events, Venue            | ⬜ Next      |
-| 7   | Opening sequence                | ⬜           |
-| 8   | Auto-scroll and music           | ⬜           |
-| 9   | Phones, accessibility, speed    | ⬜           |
+| 6   | Story, Events, Venue            | ✅ Done      |
+| 7   | Opening sequence                | ✅ Done      |
+| 8   | Auto-scroll and music           | ✅ Done      |
+| 9   | Phones, accessibility, speed    | ⬜ Next      |
 | 10  | Real content and launch         | ⬜           |
 
 ## Resuming work (read this first)
@@ -54,7 +54,7 @@ hosted on Cloudflare Pages. It is static: **no backend, no database, no RSVP**.
 | --------- | ---------------------------------------------------------- |
 | App       | React 19 + Vite 8 + TypeScript 6 (strict)                  |
 | Styling   | Tailwind CSS 4 + CSS variables                             |
-| Animation | Motion (install in step 5 or 7)                            |
+| Animation | CSS transitions and the Web Animations API (no library)    |
 | Fonts     | Fontsource (install in step 3)                             |
 | Quality   | ESLint 9, Prettier                                         |
 | Tests     | Vitest + Testing Library, Playwright (uses installed Edge) |
@@ -147,24 +147,24 @@ sections: [
 - [x] Countdown with `useCountdown` and its tests
 - **Done when:** they match the demo, with blended edges
 
-### 6. Story, Events, Venue
+### 6. Story, Events, Venue ✅
 
 - [x] Story with photo frames (done in step 4)
-- [ ] Event cards with working calendar file and directions link
-- [ ] Venue with address and map
-- **Done when:** buttons work on a phone
+- [x] Event cards with working calendar file and directions link
+- [x] Venue with address and map
+- **Done when:** buttons work on a phone (checked in a phone-sized browser; still to try on a real phone)
 
-### 7. Opening sequence
+### 7. Opening sequence ✅
 
-- [ ] Doors and medallion
-- [ ] Curtains, garden depth, text rising in
-- [ ] Akshintalu and couple, first screen only
+- [x] Doors and medallion
+- [x] Curtains, garden depth, text rising in
+- [x] Akshintalu and couple, first screen only
 - **Done when:** the timeline in `design/README.md` matches
 
-### 8. Auto-scroll and music
+### 8. Auto-scroll and music ✅
 
-- [ ] `useAutoScroll`, cancelled by any guest interaction
-- [ ] `useMusic`: starts on the tap, can be muted
+- [x] `useAutoScroll`, cancelled by any guest interaction
+- [x] Sound button on the doors (left out in step 7), `useMusic`: starts on the tap, can be muted
 - **Done when:** both behave on a phone
 
 ### 9. Phones, accessibility, speed
@@ -191,3 +191,10 @@ sections: [
   The event buttons are shown but do nothing until step 6.
 - **2026-12-16:** step 5 done. Curtains and garden are in `src/opening/`, already tied back and in three layers
   so step 7 only has to animate them. Artwork shades are in `src/theme/art.ts`.
+- **2026-12-16:** step 6 done. Calendar files and map links are built in `src/lib/`. Set `mapQuery` in the config
+  when the hall name alone does not find the right spot. Try "Add to calendar" on a real Android phone and
+  iPhone, including from inside WhatsApp; if it fails there, switch to Google Calendar links.
+- **2026-12-16:** step 7 done. Motion is not needed. `opening: false` in the config removes the doors.
+  `OpeningContext` tells sections when to animate; reduced-motion guests get no animation.
+- **2026-12-16:** step 8 done. The music file is still needed: put it in `public/` and set `music` in the
+  config; test real playback on a phone then. Scroll times are in `src/opening/timing.ts`.

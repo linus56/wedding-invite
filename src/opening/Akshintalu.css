@@ -1,0 +1,13 @@
+.akshintalu {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* Hidden except while an animation is playing. */
+.grain {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0;
+}

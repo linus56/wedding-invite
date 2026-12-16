@@ -1,0 +1,15 @@
+.sound-button {
+  position: fixed;
+  top: 76px;
+  /* Stays inside the 430px column on wide screens. */
+  right: max(16px, calc(50% - 215px + 16px));
+  z-index: 40;
+  display: flex;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 10px;
+  cursor: pointer;
+}

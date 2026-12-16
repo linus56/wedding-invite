@@ -32,3 +32,18 @@
   border: 3px dotted var(--color-marigold-light);
   border-radius: 50%;
 }
+
+/* Drops in from above as the invitation opens. */
+.thoranam-drop {
+  transition: translate 1.4s cubic-bezier(0.5, 0, 0.2, 1) 2.8s;
+}
+
+.thoranam-drop[data-opened='false'] {
+  translate: 0 -90px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .thoranam-drop {
+    transition: none;
+  }
+}
