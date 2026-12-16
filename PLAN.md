@@ -202,3 +202,5 @@ sections: [
   First visit is about 285 KB. `public/_headers` sets caching. Still to do: try it on a real phone. There are no
   photos or music yet: resize them before adding them.
 - **2026-12-16:** royal palette (maroon, crimson, gold, emerald) replaces the softer colours at the owner's request.
+- **2026-12-16:** added the save-the-date section (`src/sections/SaveTheDate/`) before the venue. Its tagline and
+  hashtag are in the config.

@@ -44,6 +44,12 @@ The events block is emerald, blended into the ivory above and below.
 - **Cormorant Garamond** (500, 600, 700, italic 500): all English text.
 - **Noto Serif Telugu** (500, 700): Telugu text.
 
+## Save the date
+
+Added by the owner on 2026-12-16, shown just before the venue. It is not in `demo.html`. The motion follows
+https://invitemaker.in/template/im183-save-the-date with our own artwork: a garlanded car drives down a
+leaf-lined road, wipes away the "Save the Date" written along it and uncovers the date, names and hashtag.
+
 ## Page order
 
 1. **Opening doors:** two embossed mango-leaf panels, gold cord down the middle, scalloped

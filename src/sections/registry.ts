@@ -3,6 +3,7 @@ import type { SectionType } from '../config/types'
 import { Countdown } from './Countdown/Countdown'
 import { Events } from './Events/Events'
 import { Hero } from './Hero/Hero'
+import { SaveTheDate } from './SaveTheDate/SaveTheDate'
 import { Story } from './Story/Story'
 import type { SectionProps } from './types'
 import { Venue } from './Venue/Venue'
@@ -15,5 +16,6 @@ export const sectionRegistry: { [T in SectionType]: ComponentType<SectionProps<T
   countdown: Countdown,
   story: Story,
   events: Events,
+  saveTheDate: SaveTheDate,
   venue: Venue,
 }

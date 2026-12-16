@@ -38,6 +38,7 @@ export const wedding: Wedding = {
       ],
     },
     { type: 'events' },
+    { type: 'saveTheDate', tagline: 'Where two hearts become one', hashtag: '#ArjunWedsLakshmi' },
     { type: 'venue' },
   ],
 }

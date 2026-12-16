@@ -33,6 +33,7 @@ export type SectionConfig =
   | { type: 'countdown' }
   | { type: 'story'; items: StoryItem[] }
   | { type: 'events' }
+  | { type: 'saveTheDate'; tagline: string; hashtag?: string }
   | { type: 'venue' }
 
 export type SectionType = SectionConfig['type']

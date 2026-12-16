@@ -1,0 +1,147 @@
+.save-date {
+  /* The car's height, and how long it takes to drive past. */
+  --car: 175px;
+  --drive: 9s;
+  --half-car: calc(var(--car) / 2);
+
+  position: relative;
+  height: 100svh;
+  min-height: 640px;
+  container-type: size;
+  overflow: hidden;
+  background: var(--color-sand);
+}
+
+/* Soft top and bottom, so the road melts into the blocks around it. */
+.save-date::before,
+.save-date::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  height: 90px;
+  pointer-events: none;
+}
+
+.save-date::before {
+  top: 0;
+  background: linear-gradient(var(--color-ivory), transparent);
+}
+
+.save-date::after {
+  bottom: 0;
+  background: linear-gradient(transparent, var(--color-ivory));
+}
+
+.save-date-edge {
+  position: absolute;
+  top: 0;
+  width: 26%;
+  height: 100%;
+}
+
+.save-date-edge-left {
+  left: 0;
+}
+
+.save-date-edge-right {
+  right: 0;
+  transform: scaleX(-1);
+}
+
+/* The whole edge sways, which phones can do without redrawing the leaves. */
+.save-date[data-playing='true'] .save-date-edge {
+  animation: save-date-sway 4s ease-in-out infinite alternate;
+}
+
+.save-date-road {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  writing-mode: vertical-rl;
+  font-size: 56px;
+  white-space: nowrap;
+}
+
+.save-date-content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-align: center;
+  /* Hidden until the car has passed: the visible edge follows the middle of the car. */
+  clip-path: inset(0 0 calc(100% + var(--half-car)) 0);
+}
+
+.save-date-car {
+  position: absolute;
+  top: calc(-1 * var(--car));
+  left: 50%;
+  z-index: 1;
+  height: var(--car);
+  translate: -50% 0;
+  filter: drop-shadow(8px 10px 6px rgb(40 10 0 / 35%));
+}
+
+.save-date[data-playing='true'] .save-date-car {
+  animation: save-date-drive var(--drive) linear 0.6s forwards;
+}
+
+.save-date[data-playing='true'] .save-date-content {
+  animation: save-date-uncover var(--drive) linear 0.6s forwards;
+}
+
+.save-date[data-playing='true'] .save-date-road {
+  animation: save-date-wipe var(--drive) linear 0.6s forwards;
+}
+
+@keyframes save-date-drive {
+  to {
+    translate: -50% calc(100cqh + var(--car));
+  }
+}
+
+@keyframes save-date-uncover {
+  to {
+    clip-path: inset(0 0 calc(-1 * var(--half-car)) 0);
+  }
+}
+
+@keyframes save-date-wipe {
+  from {
+    clip-path: inset(calc(-1 * var(--half-car)) 0 0 0);
+  }
+
+  to {
+    clip-path: inset(calc(100% + var(--half-car)) 0 0 0);
+  }
+}
+
+@keyframes save-date-sway {
+  to {
+    translate: 4px 0;
+  }
+}
+
+/* No drive: the date is simply there. */
+@media (prefers-reduced-motion: reduce) {
+  .save-date .save-date-content {
+    clip-path: none;
+    animation: none;
+  }
+
+  .save-date-car,
+  .save-date-road {
+    display: none;
+  }
+
+  .save-date .save-date-edge {
+    animation: none;
+  }
+}
