@@ -3,17 +3,17 @@
 ## Progress
 
 ```
-[██░░░░░░░░░░░░░░░░░░]  10%   1 of 10 steps done
+[████░░░░░░░░░░░░░░░░]  20%   2 of 10 steps done
 ```
 
-**Next:** step 3 (step 2, hosting, was postponed by the owner)
+**Next:** step 4 (step 2, hosting, is still postponed by the owner). Work is on the `build/site` branch.
 
 | #   | Step                            | Status       |
 | --- | ------------------------------- | ------------ |
 | 1   | Project setup, linting, tests   | ✅ Done      |
 | 2   | GitHub and Cloudflare Pages     | ⏸️ Postponed |
-| 3   | Theme, config, section registry | ⬜ Next      |
-| 4   | Shared components               | ⬜           |
+| 3   | Theme, config, section registry | ✅ Done      |
+| 4   | Shared components               | ⬜ Next      |
 | 5   | Hero, Welcome, Countdown        | ⬜           |
 | 6   | Story, Events, Venue            | ⬜           |
 | 7   | Opening sequence                | ⬜           |
@@ -127,12 +127,12 @@ sections: [
 - [ ] Owner signs in to Cloudflare and connects the repo: build `npm run build`, output `dist`
 - **Done when:** the page is live at a `pages.dev` link
 
-### 3. Theme, config, section registry
+### 3. Theme, config, section registry ✅
 
-- [ ] `theme/` variables from the colour table in `design/README.md`
-- [ ] Fonts through Fontsource
-- [ ] `config/types.ts` and `config/wedding.ts` with placeholder content
-- [ ] `sections/registry.ts` and the section renderer
+- [x] `theme/` variables from the colour table in `design/README.md`
+- [x] Fonts through Fontsource
+- [x] `config/types.ts` and `config/wedding.ts` with placeholder content
+- [x] `sections/registry.ts` and the section renderer
 - **Done when:** deleting a line from the config removes that section
 
 ### 4. Shared components
@@ -186,3 +186,4 @@ sections: [
 
 - **2026-12-16:** design approved. Step 1 done (uncommitted). Hosting postponed.
   Design saved in `design/`, plan written.
+- **2026-12-16:** step 3 done. Sections are plain stand-ins until steps 4 to 6.

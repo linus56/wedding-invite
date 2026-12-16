@@ -1,1 +1,6 @@
 @import 'tailwindcss';
+@import './theme/theme.css';
+
+body {
+  @apply bg-ivory text-ink font-serif;
+}

@@ -1,0 +1,20 @@
+/*
+ * The one place for colours and fonts. Change a value here to restyle the whole site.
+ * Tailwind turns each variable into classes, e.g. --color-kumkum gives text-kumkum and bg-kumkum.
+ */
+@theme {
+  --color-ink: #2a1712;
+  --color-ink-soft: #5a4337;
+  --color-kumkum: #b3122e;
+  --color-turmeric: #e8a317;
+  --color-gold-light: #f6cf62;
+  --color-gold-dark: #8a5d08;
+  --color-gold-line: #c9962b;
+  --color-leaf: #2e6b34;
+  --color-ivory: #fbf3e1;
+  --color-ivory-light: #fffaf0;
+  --color-sand: #f6e4bc;
+
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-telugu: 'Noto Serif Telugu', serif;
+}
