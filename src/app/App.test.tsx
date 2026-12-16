@@ -2,7 +2,7 @@ import { act, fireEvent, render, screen } from '@testing-library/react'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { App } from './App'
 
-const doorsButton = () => screen.queryByRole('button', { name: 'Tap to open the invitation' })
+const doorsButton = () => screen.queryByRole('button', { name: /tap to open/i })
 
 afterEach(() => vi.useRealTimers())
 

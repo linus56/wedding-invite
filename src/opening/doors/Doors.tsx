@@ -63,7 +63,8 @@ export function Doors({ opened, onOpen }: DoorsProps) {
       <button
         type="button"
         className="medallion"
-        aria-label="Tap to open the invitation"
+        aria-label="TAP TO OPEN తెరవడానికి తాకండి"
+
         onClick={onOpen}
       >
         <Medallion />

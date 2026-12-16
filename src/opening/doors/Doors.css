@@ -88,4 +88,9 @@
   .medallion {
     transition: none;
   }
+
+  /* With no swing to watch, the doors simply go. */
+  .doors[data-opened='true'] {
+    display: none;
+  }
 }

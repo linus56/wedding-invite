@@ -6,20 +6,20 @@
 [██████████████░░░░░░]  70%   7 of 10 steps done
 ```
 
-**Next:** step 9 (step 2, hosting, is still postponed by the owner). Work is on the `build/site` branch.
+**Next:** step 2 (hosting), then the real-phone check that finishes step 9 (step 2, hosting, is still postponed by the owner). Work is on the `build/site` branch.
 
-| #   | Step                            | Status       |
-| --- | ------------------------------- | ------------ |
-| 1   | Project setup, linting, tests   | ✅ Done      |
-| 2   | GitHub and Cloudflare Pages     | ⏸️ Postponed |
-| 3   | Theme, config, section registry | ✅ Done      |
-| 4   | Shared components               | ✅ Done      |
-| 5   | Hero, Welcome, Countdown        | ✅ Done      |
-| 6   | Story, Events, Venue            | ✅ Done      |
-| 7   | Opening sequence                | ✅ Done      |
-| 8   | Auto-scroll and music           | ✅ Done      |
-| 9   | Phones, accessibility, speed    | ⬜ Next      |
-| 10  | Real content and launch         | ⬜           |
+| #   | Step                            | Status                   |
+| --- | ------------------------------- | ------------------------ |
+| 1   | Project setup, linting, tests   | ✅ Done                  |
+| 2   | GitHub and Cloudflare Pages     | ⏸️ Postponed             |
+| 3   | Theme, config, section registry | ✅ Done                  |
+| 4   | Shared components               | ✅ Done                  |
+| 5   | Hero, Welcome, Countdown        | ✅ Done                  |
+| 6   | Story, Events, Venue            | ✅ Done                  |
+| 7   | Opening sequence                | ✅ Done                  |
+| 8   | Auto-scroll and music           | ✅ Done                  |
+| 9   | Phones, accessibility, speed    | 🟡 Real phone check left |
+| 10  | Real content and launch         | ⬜                       |
 
 ## Resuming work (read this first)
 
@@ -169,9 +169,9 @@ sections: [
 
 ### 9. Phones, accessibility, speed
 
-- [ ] Small phones (320 px) to desktop
-- [ ] Reduced-motion version
-- [ ] Image and audio sizes
+- [x] Small phones (320 px) to desktop
+- [x] Reduced-motion version
+- [x] Image and audio sizes
 - **Done when:** checks pass and it feels smooth on a real phone
 
 ### 10. Real content and launch
@@ -198,3 +198,6 @@ sections: [
   `OpeningContext` tells sections when to animate; reduced-motion guests get no animation.
 - **2026-12-16:** step 8 done. The music file is still needed: put it in `public/` and set `music` in the
   config; test real playback on a phone then. Scroll times are in `src/opening/timing.ts`.
+- **2026-12-16:** step 9 checked on 320 to 1280 px; accessibility test added (`tests/e2e/accessibility.spec.ts`).
+  First visit is about 285 KB. `public/_headers` sets caching. Still to do: try it on a real phone. There are no
+  photos or music yet: resize them before adding them.

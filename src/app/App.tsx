@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { SoundButton } from '../components/SoundButton'
 import { Thoranam } from '../components/Thoranam'
 import { wedding } from '../config/wedding'
@@ -16,6 +16,12 @@ export function App() {
   useScrollLock(!opened)
   useAutoScroll(wedding.opening && opened, autoScrollStops)
 
+  // The doors button disappears, so keyboard and screen reader users are moved to the invitation.
+  const main = useRef<HTMLElement>(null)
+  useEffect(() => {
+    if (wedding.opening && opened) main.current?.focus({ preventScroll: true })
+  }, [opened])
+
   const open = () => {
     setOpened(true)
     // Called straight from the tap, which is what lets the browser play sound.
@@ -28,7 +34,9 @@ export function App() {
       {wedding.music && <SoundButton muted={music.muted} onToggle={music.toggle} />}
       {/* Nothing behind the doors can be reached until they open. */}
       <main
-        className="mx-auto min-h-dvh max-w-[430px]"
+        ref={main}
+        tabIndex={-1}
+        className="mx-auto min-h-dvh max-w-[430px] outline-none"
         aria-label="Wedding invitation"
         inert={!opened}
       >

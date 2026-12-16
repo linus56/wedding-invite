@@ -13,11 +13,12 @@
   --u: min(100cqw / 390, 100cqh / 844);
 }
 
+/* The small lines have a smallest size, so they stay readable on small phones. */
 .hero-text {
   position: absolute;
   top: calc(var(--u) * 112);
   left: 50%;
-  width: calc(var(--u) * 280);
+  width: max(260px, var(--u) * 280);
   translate: -50% 0;
   display: flex;
   flex-direction: column;
@@ -28,11 +29,11 @@
 }
 
 .hero-blessing {
-  font-size: calc(var(--u) * 13);
+  font-size: max(11px, var(--u) * 13);
 }
 
 .hero-lead {
-  font-size: calc(var(--u) * 18);
+  font-size: max(14px, var(--u) * 18);
 }
 
 .hero-name {
@@ -45,13 +46,13 @@
 }
 
 .hero-parents {
-  font-size: calc(var(--u) * 14);
+  font-size: max(12px, var(--u) * 14);
 }
 
 .hero-date {
   margin-top: calc(var(--u) * 8);
   padding: calc(var(--u) * 6) calc(var(--u) * 12);
-  font-size: calc(var(--u) * 18);
+  font-size: max(14px, var(--u) * 18);
 }
 
 .hero-fade {
@@ -94,5 +95,16 @@
   .hero-line,
   .hero-cue {
     transition: none;
+  }
+}
+
+/* On short screens the lines sit closer, so the date clears the temple. */
+@container (max-height: 700px) {
+  .hero-text {
+    gap: 2px;
+  }
+
+  .hero-date {
+    margin-top: 0;
   }
 }

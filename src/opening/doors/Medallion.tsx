@@ -75,7 +75,7 @@ export function Medallion() {
         className="font-serif"
       >
         TAP TO OPEN
-      </text>
+      </text>{' '}
       <text
         x={120}
         y={183}
