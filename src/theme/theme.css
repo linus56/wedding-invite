@@ -2,7 +2,7 @@
  * The one place for colours and fonts. Change a value here to restyle the whole site.
  * Tailwind turns each variable into classes, e.g. --color-kumkum gives text-kumkum and bg-kumkum.
  */
-@theme {
+@theme static {
   --color-ink: #2a1712;
   --color-ink-soft: #5a4337;
   --color-kumkum: #b3122e;
@@ -14,6 +14,22 @@
   --color-ivory: #fbf3e1;
   --color-ivory-light: #fffaf0;
   --color-sand: #f6e4bc;
+
+  --color-card: #fff9ec;
+  --color-leaf-mid: #3d7f40;
+  --color-leaf-light: #8dbb6a;
+  --color-marigold: #e8701a;
+  --color-marigold-light: #ffc23c;
+
+  /* The colour blend into and out of the countdown. */
+  --color-blend-gold: #f0c468;
+  --color-blend-orange: #e07f35;
+  --color-blend-red: #c3352f;
+
+  --color-curtain: #f7e3b0;
+  --color-curtain-light: #fff6da;
+  --color-curtain-shade: #e9c97f;
+  --color-pearl: #d9b765;
 
   --font-serif: 'Cormorant Garamond', Georgia, serif;
   --font-telugu: 'Noto Serif Telugu', serif;

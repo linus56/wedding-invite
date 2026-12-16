@@ -1,0 +1,16 @@
+/* Red in the middle, melting into the sand above and the ivory below. */
+.countdown {
+  background: linear-gradient(
+    180deg,
+    var(--color-sand) 0,
+    var(--color-blend-gold) 55px,
+    var(--color-blend-orange) 115px,
+    var(--color-blend-red) 180px,
+    var(--color-kumkum) 250px,
+    var(--color-kumkum) calc(100% - 250px),
+    var(--color-blend-red) calc(100% - 180px),
+    var(--color-blend-orange) calc(100% - 115px),
+    var(--color-blend-gold) calc(100% - 55px),
+    var(--color-ivory) 100%
+  );
+}

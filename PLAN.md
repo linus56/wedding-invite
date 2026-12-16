@@ -3,19 +3,19 @@
 ## Progress
 
 ```
-[████░░░░░░░░░░░░░░░░]  20%   2 of 10 steps done
+[████████░░░░░░░░░░░░]  40%   4 of 10 steps done
 ```
 
-**Next:** step 4 (step 2, hosting, is still postponed by the owner). Work is on the `build/site` branch.
+**Next:** step 6 (step 2, hosting, is still postponed by the owner). Work is on the `build/site` branch.
 
 | #   | Step                            | Status       |
 | --- | ------------------------------- | ------------ |
 | 1   | Project setup, linting, tests   | ✅ Done      |
 | 2   | GitHub and Cloudflare Pages     | ⏸️ Postponed |
 | 3   | Theme, config, section registry | ✅ Done      |
-| 4   | Shared components               | ⬜ Next      |
-| 5   | Hero, Welcome, Countdown        | ⬜           |
-| 6   | Story, Events, Venue            | ⬜           |
+| 4   | Shared components               | ✅ Done      |
+| 5   | Hero, Welcome, Countdown        | ✅ Done      |
+| 6   | Story, Events, Venue            | ⬜ Next      |
 | 7   | Opening sequence                | ⬜           |
 | 8   | Auto-scroll and music           | ⬜           |
 | 9   | Phones, accessibility, speed    | ⬜           |
@@ -135,21 +135,21 @@ sections: [
 - [x] `sections/registry.ts` and the section renderer
 - **Done when:** deleting a line from the config removes that section
 
-### 4. Shared components
+### 4. Shared components ✅
 
-- [ ] `SectionHeading`, `Button`, `ArchFrame`, `Thoranam`, `Reveal`
+- [x] `SectionHeading`, `Button`, `ArchFrame`, `ArchCard`, `Diamond`, `Divider`, `Thoranam`, `Reveal`
 - **Done when:** they look like the demo
 
-### 5. Hero, Welcome, Countdown
+### 5. Hero, Welcome, Countdown ✅
 
-- [ ] Hero with garden artwork and text (static first)
-- [ ] Welcome block
-- [ ] Countdown with `useCountdown` and its tests
+- [x] Hero with garden artwork and text (static first)
+- [x] Welcome block
+- [x] Countdown with `useCountdown` and its tests
 - **Done when:** they match the demo, with blended edges
 
 ### 6. Story, Events, Venue
 
-- [ ] Story with photo frames
+- [x] Story with photo frames (done in step 4)
 - [ ] Event cards with working calendar file and directions link
 - [ ] Venue with address and map
 - **Done when:** buttons work on a phone
@@ -187,3 +187,7 @@ sections: [
 - **2026-12-16:** design approved. Step 1 done (uncommitted). Hosting postponed.
   Design saved in `design/`, plan written.
 - **2026-12-16:** step 3 done. Sections are plain stand-ins until steps 4 to 6.
+- **2026-12-16:** step 4 done. `Reveal` uses CSS and `useInView`; Motion is still to be installed for step 7.
+  The event buttons are shown but do nothing until step 6.
+- **2026-12-16:** step 5 done. Curtains and garden are in `src/opening/`, already tied back and in three layers
+  so step 7 only has to animate them. Artwork shades are in `src/theme/art.ts`.

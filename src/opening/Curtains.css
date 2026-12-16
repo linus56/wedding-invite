@@ -1,0 +1,47 @@
+.curtain {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 50%;
+}
+
+.curtain-left {
+  left: 0;
+}
+
+/* The right side is the left side, mirrored. */
+.curtain-right {
+  right: 0;
+  transform: scaleX(-1);
+}
+
+.curtain-cloth {
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--color-curtain) 0,
+    var(--color-curtain-light) 9px,
+    var(--color-curtain-shade) 22px,
+    var(--color-curtain) 30px
+  );
+}
+
+.curtain-pearl {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  margin: -4px 0 0 -4px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, white, var(--color-pearl));
+}
+
+.curtain-tie {
+  position: absolute;
+  top: 43%;
+  left: 0;
+  width: 40px;
+  height: 14px;
+  border-radius: 7px;
+  background: linear-gradient(var(--color-gold-light), var(--color-gold-dark));
+}
