@@ -1,0 +1,82 @@
+# Final approved design
+
+The owner approved this design. The real site must match it.
+
+## How to check against it
+
+- **Open it:** double-click `demo.html` (needs internet for the fonts). Tap the medallion.
+- **Whole page at once:** add `#full` to the address (`demo.html#full`).
+- **Exact values:** `source/Main.dc.html` holds every style, SVG drawing, timing and keyframe.
+  When this file and the code disagree, the code in `source/` wins.
+- **Online copy:** https://claude.ai/artifact/NAYzfrAKcZ8B1dNZBdC4TW (private to the owner).
+
+`demo.html` and `source/` are references only. Do not import them into `src/`, lint them or ship them.
+`source/*.dc.html` needs the design canvas runtime, so it does not open on its own.
+
+## Screen
+
+Designed at **390 x 844** (phone). On larger screens, keep the column centred.
+
+## Colours
+
+| Use | Value |
+|---|---|
+| Ink (body text) | `#2A1712` |
+| Soft ink | `#5A4337` |
+| Kumkum red (names, headings, countdown) | `#B3122E` |
+| Turmeric | `#E8A317` |
+| Light gold | `#F6CF62` |
+| Dark gold | `#8A5D08`, `#A8700B` |
+| Gold line | `#C9962B`, `#C9A24A` |
+| Mango leaf green | `#2E6B34` |
+| Ivory (page) | `#FBF3E1`, `#FFFAF0` |
+| Warm sand | `#F6E4BC`, `#FBE7B5` |
+
+## Fonts
+
+- **Cormorant Garamond** (500, 600, 700, italic 500): all English text.
+- **Noto Serif Telugu** (500, 700): Telugu text.
+
+## Page order
+
+1. **Opening doors:** two embossed mango-leaf panels, gold cord down the middle, scalloped
+   medallion with pearls ("TAP TO OPEN" / తెరవడానికి తాకండి), sound button top right.
+2. **Hero:** curtains with pearl edges over a garden (gopuram, banana plants, kalash pots,
+   lotus pond, flower bed). Blessing, names, parents' names, date. "SCROLL" pill.
+3. **Welcome:** సాదర ఆహ్వానం and an invitation message, full screen.
+4. **Countdown:** శుభ ముహూర్తం, days / hours / mins / secs in arched boxes, full screen, red.
+5. **Story (మా కథ):** Pelli choopulu, Nischitartham, Seven steps, each with an arched photo frame.
+6. **Events (పెళ్లి వేడుకలు):** Haldi, Sangeet, Muhurtham, Reception, with "Add to calendar"
+   and "Directions".
+7. **Venue (కళ్యాణ వేదిక):** hall, address, map, closing line మీ రాక మాకు ఆనందం.
+
+The mango-leaf thoranam stays fixed at the top after opening.
+Blocks blend into each other with gradients. There are no hard colour edges.
+
+## Timeline after the tap
+
+| Time | What happens |
+|---|---|
+| 0 s | Medallion fades and grows slightly |
+| 0.3 s | Doors swing open (1.8 s) |
+| 1.3 s | Curtains draw apart and tie back (2.2 s) |
+| 1.6 – 2.2 s | Garden layers settle: far, middle, near (2.6 s each) |
+| 2.6 s | Akshintalu burst from both sides; bride (left) and groom (right) peep in for 3.2 s |
+| 2.8 s | Thoranam drops in |
+| 3.4 – 5.5 s | Text lines rise in one by one (0.3 s apart) |
+| 6 s | "SCROLL" hint appears |
+| 9 s | Auto-scroll to Welcome (2.8 s, sine easing) |
+| 16.8 s | Auto-scroll to Countdown |
+
+- Akshintalu and the couple appear **only on this first screen**, never while scrolling.
+- A scroll, wheel or touch by the guest cancels the auto-scroll.
+- Welcome and Countdown text fades and rises in when reached (1.8 s).
+
+## Placeholders in the demo
+
+Names (Arjun & Lakshmi), parents' names, dates (countdown target `2027-02-14T09:22:00+05:30`),
+venue, address, map, story photos and story text. The sound button plays nothing, and the
+calendar and directions buttons do nothing yet. The real site must make these work.
+
+Events shown: Haldi 12 Feb 9:00 AM, Sangeet 13 Feb 6:30 PM, Muhurtham 14 Feb 9:22 AM,
+Reception 16 Feb 7:00 PM.
