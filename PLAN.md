@@ -183,6 +183,12 @@ sections: [
 - [ ] Domain (optional)
 - **Done when:** the owner approves the live link
 
+## Future improvements
+
+- **Sideways slides:** "Our story" and "The celebrations" show one item at a time and move left to the next.
+  Moving from the story block to the celebrations block stays a vertical scroll. To settle when building: how
+  the automatic scroll steps through the slides, and controls for guests who cannot swipe.
+
 ## Log
 
 - **2026-12-16:** design approved. Step 1 done (uncommitted). Hosting postponed.

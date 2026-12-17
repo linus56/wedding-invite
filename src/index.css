@@ -4,3 +4,9 @@
 body {
   @apply bg-ivory text-ink font-serif;
 }
+
+/* Keyboard focus ring for every control, in the palette. */
+:focus-visible {
+  outline: 2px solid var(--color-gold-dark);
+  outline-offset: 3px;
+}
